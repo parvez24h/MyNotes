@@ -1,16 +1,48 @@
-# my_notes
+# 📝 MyNotes – Flutter Notes App (Hive Local Storage)
 
-A new Flutter project.
+MyNotes is a simple and lightweight notes-taking app built using Flutter and Hive for fast, secure, and offline-first local data storage. Ideal for quick journaling, to-do lists, or idea tracking – all without needing an internet connection.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🗒️ Create, read, update, and delete notes (CRUD)
+- 💾 Offline storage using Hive (No Firebase/Internet required)
+- 🌙 Clean & responsive UI
+- 📦 Persistent local database
+- ⚡ Fast performance with lightweight data handling
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Built With
+
+- Flutter
+- Hive (`hive` and `hive_flutter`)
+- Dart
+- Material Design
+
+---
+
+## 📸 Screenshots
+
+<!-- Add your screenshots here -->
+| Notes List | Add Note | Edit Note |
+|------------|----------|-----------|
+| ![](screenshots/list.png) | ![](screenshots/add.png) | ![](screenshots/edit.png) |
+
+---
+
+## 🔧 Getting Started
+
+### Prerequisites
+
+- Flutter SDK installed
+- Any IDE like Android Studio or VS Code
+
+### Installation
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/parvez24h/mynotes.git
+cd mynotes
